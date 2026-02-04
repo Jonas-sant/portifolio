@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@media screen and (max-width:600px){
+
+    .aboutMe{
+        background-image: url('../../public/assets/img/about_me.svg');
+        background-repeat: no-repeat;
+        background-size: 95%;
+        background-position-x: 5px;
+        background-position-y: 10px;
+    }
+    .mySkills{
+        background-image:url('../../public/assets/img/SKILLS.svg');
+        background-repeat: no-repeat;
+        background-size:115%;
+        background-position:center
+    }
+
+}
+
+@media screen and (min-width:602px){
+    .aboutMe{
+        background-image: url('../../public/assets/img/about_me.svg');
+        background-repeat: no-repeat;
+        background-size: 60%;
+        background-position-x: 5px;
+        background-position-y: 60px;
+    }
+        .mySkills{
+        background-image:url('../../public/assets/img/SKILLS.svg');
+        background-repeat: no-repeat;
+        background-size: 50%;
+        background-position-x: 650px;
+        background-position-y: 150px;
+    }
+}
+
